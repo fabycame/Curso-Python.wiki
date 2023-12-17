@@ -4,7 +4,7 @@ Importar tkinter en un proyecto de Python es un proceso sencillo. tkinter es la 
 
 > Antes de importar tkinter, asegúrate de que esté instalado en tu sistema. tkinter suele venir preinstalado con Python, pero puedes verificarlo ejecutando el siguiente comando en tu terminal o consola:
 
-![image](https://github.com/fabycame/Curso-Python/assets/29123178/f455fd7e-59b2-477c-9915-4d4c4e4b3c0f)
+![image](https://github.com/fabycame/Curso-Python/assets/29123178/9aa59fb7-783e-4f77-9579-ac9125e7ce4f)
 
 Si tkinter está instalado, no verás ningún mensaje de error.
 
@@ -13,7 +13,7 @@ Si tkinter está instalado, no verás ningún mensaje de error.
 > Abre tu editor de texto o entorno de desarrollo integrado (IDE) y crea un nuevo archivo para tu proyecto.
 > Para importar Tkinter, utiliza la siguiente línea al inicio de tu archivo de Python:
 
-![image](https://github.com/fabycame/Curso-Python/assets/29123178/181070df-e0fb-4c99-93e6-db36ba3c528f)
+![image](https://github.com/fabycame/Curso-Python/assets/29123178/8acc4433-9795-4bc8-b209-9effbe3a058f)
 
 Esto importará el módulo completo y le asignará el alias tk para que puedas acceder a las clases y funciones de tkinter usando tk.
 
