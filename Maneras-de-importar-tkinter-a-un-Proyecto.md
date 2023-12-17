@@ -33,5 +33,5 @@ Esto importará el módulo completo y le asignará el alias tk para que puedas a
 
 ![image](https://github.com/fabycame/Curso-Python/assets/29123178/caf83b27-b431-4540-8b6c-531916e1a99a)
 
-
+> El método mainloop() inicia el bucle principal de la interfaz gráfica, permitiendo que la aplicación responda a eventos.
 
