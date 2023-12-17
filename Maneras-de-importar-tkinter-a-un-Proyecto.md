@@ -20,7 +20,7 @@ Esto importará el módulo completo y le asignará el alias tk para que puedas a
 **3. Crear una ventana principal:**
 > Puedes comenzar creando una ventana principal. Agrega el siguiente código para crear una ventana simple:
 
-![image](https://github.com/fabycame/Curso-Python/assets/29123178/6f5be026-0c85-4688-8357-75eef77b6057)
+![image](https://github.com/fabycame/Curso-Python/assets/29123178/e5190c5a-4629-41aa-a7fa-6dac59b54b66)
 
 **4. Agregar componentes a la ventana:**
 > Ahora puedes agregar diversos componentes como botones, etiquetas, cuadros de texto, etc. Aquí tienes un ejemplo con un botón:
