@@ -25,7 +25,7 @@ Esto importará el módulo completo y le asignará el alias tk para que puedas a
 **4. Agregar componentes a la ventana:**
 > Ahora puedes agregar diversos componentes como botones, etiquetas, cuadros de texto, etc. Aquí tienes un ejemplo con un botón:
 
-![image](https://github.com/fabycame/Curso-Python/assets/29123178/2beb2d2f-6b99-4f91-80db-cf7dfea536da)
+![image](https://github.com/fabycame/Curso-Python/assets/29123178/ab4a63e3-7b55-4ef0-9464-5840ac759dc8)
 
 **5. Iniciar el bucle principal:**
 
