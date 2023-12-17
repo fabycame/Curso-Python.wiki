@@ -27,8 +27,11 @@ Esto importará el módulo completo y le asignará el alias tk para que puedas a
 
 ![image](https://github.com/fabycame/Curso-Python/assets/29123178/2beb2d2f-6b99-4f91-80db-cf7dfea536da)
 
+**5. Iniciar el bucle principal:**
 
+> Para que la ventana se muestre y la aplicación esté en ejecución, agrega el siguiente código al final:
 
+![image](https://github.com/fabycame/Curso-Python/assets/29123178/caf83b27-b431-4540-8b6c-531916e1a99a)
 
 
 
