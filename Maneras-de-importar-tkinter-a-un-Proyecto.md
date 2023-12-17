@@ -39,6 +39,43 @@ El código completo podría verse así:
 
 ![image](https://github.com/fabycame/Curso-Python/assets/29123178/17f77602-e4bb-4ccc-9dba-161f9353831d)
 
+Guarda tu archivo con una extensión ".py" y ejecútalo. Deberías ver una ventana con un botón que dice "Haz clic". Este es un ejemplo básico, y puedes expandirlo según las necesidades de tu proyecto.
+
+
+Además de la forma estándar de importar Tkinter utilizando import tkinter as tk, también puedes importar módulos específicos de Tkinter según tus necesidades. Esto puede ser útil si solo necesitas ciertas funcionalidades de Tkinter y quieres evitar la importación de todo el módulo.
+
+Aquí tienes algunos ejemplos de cómo importar módulos específicos de Tkinter:
+
+**1. Importar todo:**
+
+![image](https://github.com/fabycame/Curso-Python/assets/29123178/da34a85e-0315-4aa3-a639-d37f361e6ac3)
+
+Esta forma de importación te permite acceder a todas las clases y funciones de Tkinter directamente sin necesidad de usar el prefijo tk.. Sin embargo, es menos recomendable ya que podría causar conflictos si importas otros módulos con nombres similares.
+
+**2. Importar clases específicas:**
+Puedes importar clases específicas de Tkinter si solo necesitas algunas de ellas. Por ejemplo:
+
+![image](https://github.com/fabycame/Curso-Python/assets/29123178/2c7b40f7-c2a6-4295-96a4-11e2631de67b)
+
+Ahora puedes usar Tk y Button directamente en tu código sin necesidad de usar el prefijo tk..
+
+*** Alias para clases:**
+También puedes asignar alias a las clases que importas:
+
+![image](https://github.com/fabycame/Curso-Python/assets/29123178/f60d6df4-1539-44f0-a2eb-bd2d7402acac)
+
+Luego, puedes usar tk_Tk y tk_Button en tu código.
+
+En general, la forma estándar de importar Tkinter (import tkinter as tk) es muy común y recomendada, ya que proporciona un nombre claro y evita posibles conflictos de nombres en tu código. Sin embargo, las otras opciones pueden ser útiles en situaciones específicas. Escoge la que mejor se adapte a tus necesidades y preferencias.
+
+
+
+
+
+
+
+
+
 
 
 
